@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 48" role="img" aria-label="Play in your browser. Incremental bureaucratic satire. 6 languages.">
+<style>.run{animation:run 28s linear infinite}@keyframes run{to{transform:translateX(-1300px)}}@media (prefers-reduced-motion:reduce){.run{animation:none}}</style>
+<rect width="1200" height="48" fill="#23211e"/><rect y="3" width="1200" height="2" fill="#e09b3d"/><rect y="43" width="1200" height="2" fill="#e09b3d"/>
+<g class="run" fill="#efe6d5" font-family="Courier New, monospace" font-size="20" font-weight="bold"><text x="0" y="31" textLength="1300" lengthAdjust="spacingAndGlyphs">▶ PLAY IN YOUR BROWSER  ✦  INCREMENTAL BUREAUCRATIC SATIRE  ✦  COZY CONSPIRACY DESK SIMULATOR  ✦  6 LANGUAGES  ✦  </text><text x="1300" y="31" textLength="1300" lengthAdjust="spacingAndGlyphs">▶ PLAY IN YOUR BROWSER  ✦  INCREMENTAL BUREAUCRATIC SATIRE  ✦  COZY CONSPIRACY DESK SIMULATOR  ✦  6 LANGUAGES  ✦  </text></g>
+</svg>
